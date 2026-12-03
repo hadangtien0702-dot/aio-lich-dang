@@ -1,0 +1,121 @@
+{
+  "tai_khoan": "aio.studio7",
+  "cap_nhat": "2026-12-03T11:32:06.478Z",
+  "bai": [
+    {
+      "ma": "IG01",
+      "loai": "anh",
+      "ten": "Mê cung thư mục",
+      "gio": "2026-11-27T13:32:57.000Z",
+      "link": "https://www.instagram.com/aio.studio7/p/DgPy7ajjyD0/",
+      "chu": "1/9\n2 a.m. The client wants that frame from last week's call.\nYou know you screenshotted it. You remember the exact moment.\nDesktop. Downloads. \"Screenshot 2026-11-19 at 23.41\". Not that one either.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG01.jpg",
+      "trang_thai": "da-len"
+    },
+    {
+      "ma": "IG02",
+      "loai": "anh",
+      "ten": "Khay giữ ảnh",
+      "gio": "2026-11-28T15:32:48.000Z",
+      "link": "https://www.instagram.com/aio.studio7/p/DgSlcBcH0Gc/",
+      "chu": "2/9\nWhat if every screenshot just stayed?\nNot buried in a folder. Waiting in one tray, newest on top, right where you left it.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG02.jpg",
+      "trang_thai": "da-len"
+    },
+    {
+      "ma": "IG03",
+      "loai": "anh",
+      "ten": "Kéo thẳng vào timeline",
+      "gio": "2026-11-29T13:25:34.000Z",
+      "link": "https://www.instagram.com/aio.studio7/p/DgU7q--n6Rj/",
+      "chu": "3/9\nFound it. Now: save as, rename, open the folder, drag it over…\nOr grab it from the tray and drop it straight into the timeline.\nDone before the coffee gets cold.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG03.jpg",
+      "trang_thai": "da-len"
+    },
+    {
+      "ma": "V01",
+      "loai": "reel",
+      "ten": "Giới thiệu Shot & Save",
+      "dai": 36.6,
+      "gio": "2026-12-03T10:50:53.000Z",
+      "link": "https://www.instagram.com/aio.studio7/reel/Dge9GUkJoYv/",
+      "chu": "Five years. One editor. Thousands of screenshots, and never the one he needed.\n\nHe'd spot the perfect frame, grab it, and lose it in a folder that never ended. So he built a shelf for ideas.\n\nBox anything on screen. It waits right beside you. Pin it over Premiere, drag it into Figma, send it to the client.\n\nAiO Shot & Save. Made by an editor, for everyone who hunts for the perfect frame.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/V01.jpg",
+      "trang_thai": "da-len"
+    },
+    {
+      "ma": "IG04",
+      "loai": "anh",
+      "ten": "Ghim ảnh trên Premiere",
+      "gio": "2026-12-03T21:07:00+07:00",
+      "chu": "4/9 That reference you keep glancing at? Pin it. It floats over Premiere while you cut, so you stop alt-tabbing every ten seconds.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG04.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "IG05",
+      "loai": "anh",
+      "ten": "Kéo giãn khay",
+      "gio": "2026-12-04T00:13:00+07:00",
+      "chu": "5/9 Forty screenshots and a tray that only shows six? Grab a corner and pull. More rows, same size, every shot in view.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG05.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "IG06",
+      "loai": "anh",
+      "ten": "Hút màu",
+      "gio": "2026-12-04T21:04:00+07:00",
+      "chu": "6/9 That orange in the client's moodboard. Point at it and take it. The exact color is yours, no guessing by eye.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG06.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "IG07",
+      "loai": "anh",
+      "ten": "Quay màn hình",
+      "gio": "2026-12-05T00:17:00+07:00",
+      "chu": "7/9 Some ideas move: a transition, a hover, a glitch you saw once. Record the screen, and the clip waits in the tray next to your stills.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG07.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "IG08",
+      "loai": "anh",
+      "ten": "Bảng ý tưởng",
+      "gio": "2026-12-05T21:09:00+07:00",
+      "chu": "8/9 Ideas all over the place? Put them on one board. Move them, group them, see the whole thing at once.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG08.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "IG09",
+      "loai": "anh",
+      "ten": "Làm bởi editor",
+      "gio": "2026-12-06T00:11:00+07:00",
+      "chu": "9/9 We edit too. Every feature here started as something we needed at 2 a.m. on a real deadline. AiO Shot & Save. Made by editors, for editors.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
+      "anh": "img/IG09.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "V02",
+      "loai": "reel",
+      "ten": "Khay ảnh",
+      "dai": 49.8,
+      "gio": "2026-12-06T21:05:00+07:00",
+      "chu": "Hundreds of screenshots a day. Every one lands on your shelf, right on your screen.\n\nNeed one? Drag. Drop. Done.\nNeed more? Stretch the shelf. More rows, never blurry.\nClose the app. Tomorrow, your latest shots are still there.\n\n#videoeditor #premierepro #productivitytools #screenshot #designworkflow #aioshotsave",
+      "anh": "img/V02.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "V03",
+      "loai": "reel",
+      "ten": "Kéo giãn khay",
+      "dai": 16.9,
+      "gio": "2026-12-07T00:13:00+07:00",
+      "chu": "Took a screenshot. Now where did it go?\n\nToo many for one row? Grab any corner and stretch. More rows, not more blur.\nBig enough to see them all, small enough to keep working.\n\n#videoediting #editingtips #premierepro #creativetools #workflow #aioshotsave",
+      "anh": "img/V03.jpg",
+      "trang_thai": "da-hen"
+    }
+  ]
+}
