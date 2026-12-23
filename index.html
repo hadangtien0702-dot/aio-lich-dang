@@ -72,6 +72,42 @@ details.qua[open] > summary::before { transform: rotate(90deg); }
 .tt.hen { color: var(--cam); background: rgba(255, 122, 51, .12); }
 .tt.toi { color: var(--vang); background: rgba(245, 192, 74, .12); }
 
+/* lịch tháng */
+.thang { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 22px; align-items: start; }
+.dieu { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.dieu h2 { margin: 0; font-size: 19px; font-weight: 700; }
+.dem-thang { color: var(--phu); font-size: 14px; flex: 1; white-space: nowrap; }
+.o-ngay .bai-o img[src*="img/H"] { object-position: 50% 84%; }
+.nut-nho, .nut-tron { min-height: 44px; border: 1px solid var(--vach); background: var(--mat2); border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 14px; }
+.nut-nho { padding: 0 14px; }
+.nut-tron { width: 44px; font-size: 20px; line-height: 1; }
+.nut-nho:hover, .nut-tron:hover { border-color: #3a3a41; }
+.thu-hang, .o-lich { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.thu-hang span { text-align: center; color: var(--mo); font-size: 12px; font-weight: 600; padding: 4px 0; }
+.o-ngay { min-height: 104px; background: var(--mat); border: 1px solid var(--vach); border-radius: 10px; padding: 6px; cursor: pointer; text-align: left; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.o-ngay:hover { border-color: #3a3a41; background: var(--mat2); }
+.o-ngay.ngoai { opacity: .45; }
+.o-ngay .so-ngay { font-size: 13px; font-weight: 600; color: var(--phu); font-variant-numeric: tabular-nums; width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; }
+.o-ngay.nay .so-ngay { background: var(--cam-dam); color: #fff; }
+.o-ngay[aria-pressed="true"] { border-color: var(--chu); background: var(--mat2); }
+.o-ngay .hinh-o { display: flex; flex-direction: column; gap: 4px; min-width: 0; width: 100%; }
+.o-ngay .bai-o { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.o-ngay .bai-o img { width: 26px; height: 33px; object-fit: cover; border-radius: 4px; flex: none; border-bottom: 3px solid var(--mau); }
+.o-ngay .bai-o span { font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--mau); }
+.mau-len { --mau: var(--xanh); } .mau-hen { --mau: var(--cam); } .mau-toi { --mau: var(--vang); }
+.chu-giai { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; color: var(--phu); font-size: 13px; }
+.cg { display: inline-flex; align-items: center; gap: 6px; }
+.cg::before { content: ""; width: 10px; height: 4px; border-radius: 2px; }
+.cg.len::before { background: var(--xanh); } .cg.hen::before { background: var(--cam); } .cg.toi::before { background: var(--vang); }
+.ngay-chon h3 { margin: 4px 0 10px; font-size: 15px; display: flex; gap: 8px; }
+.ngay-chon h3 .nay { color: var(--cam); }
+.ngay-chon .rong { color: var(--mo); font-size: 14px; }
+.ngay-chon .dong { grid-template-columns: 54px 1fr; grid-template-areas: "h g" "h n" "h t"; row-gap: 4px; column-gap: 12px; }
+.ngay-chon .dong .gio { grid-area: g; font-size: 15px; }
+.ngay-chon .dong img { grid-area: h; align-self: start; }
+.ngay-chon .dong .nd { grid-area: n; }
+.ngay-chon .dong .tt { grid-area: t; justify-self: start; }
+
 /* lưới trang */
 .luoi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; max-width: 620px; margin: 0 auto; }
 .luoi button { position: relative; aspect-ratio: 3 / 4; border: 0; padding: 0; background: var(--mat2); cursor: pointer; overflow: hidden; }
@@ -111,6 +147,14 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
   .dong img { grid-area: h; align-self: start; }
   .dong .nd { grid-area: n; }
   .dong .tt { grid-area: t; justify-self: start; }
+  .thang { grid-template-columns: 1fr; gap: 16px; }
+  .thu-hang, .o-lich { gap: 3px; }
+  .o-ngay { min-height: 64px; padding: 4px 3px; align-items: center; border-radius: 8px; }
+  .o-ngay .bai-o span { display: none; }
+  .o-ngay .bai-o { display: inline-flex; }
+  .o-ngay .bai-o img { width: 18px; height: 23px; border-radius: 3px; }
+  .o-ngay .hinh-o { flex-direction: row; flex-wrap: wrap; gap: 2px; justify-content: center; }
+  .dieu h2 { font-size: 15px; white-space: nowrap; } .dieu { gap: 5px; } .dem-thang { font-size: 13px; } .nut-nho { padding: 0 9px; font-size: 13px; white-space: nowrap; }
   .hop { grid-template-columns: 1fr; }
   .hop .hinh img { max-height: 46dvh; }
   .hop .ben { max-height: none; overflow: visible; }
@@ -139,12 +183,30 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
   </section>
 
   <nav class="the" role="tablist" aria-label="Chế độ xem">
-    <button role="tab" id="tabLich" aria-selected="true" aria-controls="lich">Lịch</button>
+    <button role="tab" id="tabThang" aria-selected="true" aria-controls="thangKhung">Lịch tháng</button>
+    <button role="tab" id="tabLich" aria-selected="false" aria-controls="lich">Theo ngày</button>
     <button role="tab" id="tabLuoi" aria-selected="false" aria-controls="luoiKhung">Lưới trang</button>
   </nav>
 
   <main>
-    <section id="lich" role="tabpanel" aria-labelledby="tabLich"></section>
+    <section id="thangKhung" role="tabpanel" aria-labelledby="tabThang">
+      <div class="thang">
+        <div class="cot-lich">
+          <div class="dieu">
+            <h2 id="thangTen"></h2>
+            <span class="dem-thang" id="thangDem"></span>
+            <button type="button" class="nut-nho" id="thangNay">Hôm nay</button>
+            <button type="button" class="nut-tron" id="thangTruoc" aria-label="Tháng trước">‹</button>
+            <button type="button" class="nut-tron" id="thangSau" aria-label="Tháng sau">›</button>
+          </div>
+          <div class="thu-hang" aria-hidden="true"><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span></div>
+          <div class="o-lich" id="oLich"></div>
+          <div class="chu-giai"><span class="cg len">Đã lên</span><span class="cg hen">Đã hẹn giờ</span><span class="cg toi">Tới giờ đăng</span></div>
+        </div>
+        <aside class="ngay-chon" id="ngayChon" aria-live="polite"></aside>
+      </div>
+    </section>
+    <section id="lich" role="tabpanel" aria-labelledby="tabLich" hidden></section>
     <section id="luoiKhung" role="tabpanel" aria-labelledby="tabLuoi" hidden>
       <div class="luoi" id="luoi"></div>
       <p class="ghichu">Trang @aio.studio7 khi mọi bài đã lên. Ô mờ là bài đã hẹn giờ.</p>
@@ -271,6 +333,70 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
     con.forEach(function (k) { veNgay(k, khung); });
   }
 
+  // Lịch tháng: tuần bắt đầu thứ hai; ngày xếp theo múi giờ đang chọn.
+  var thang = null, ngayChon = null;
+  function khoaUTC(d) { return d.toISOString().slice(0, 10); }
+  function veThang() {
+    var nay = phan(new Date(), tz).khoa;
+    if (!thang) { thang = { y: +nay.slice(0, 4), m: +nay.slice(5, 7) }; }
+    if (!ngayChon) ngayChon = nay;
+    var nhom = {};
+    data.bai.slice().sort(function (a, b) { return new Date(a.gio) - new Date(b.gio); })
+      .forEach(function (b) { var k = phan(new Date(b.gio), tz).khoa; (nhom[k] = nhom[k] || []).push(b); });
+    var tien = thang.y + "-" + String(thang.m).padStart(2, "0");
+    $("thangTen").textContent = "Tháng " + thang.m + ", " + thang.y;
+    var soThang = Object.keys(nhom).filter(function (k) { return k.slice(0, 7) === tien; })
+      .reduce(function (s, k) { return s + nhom[k].length; }, 0);
+    $("thangDem").textContent = soThang ? soThang + " bài" : "Chưa có bài";
+    var dau = new Date(Date.UTC(thang.y, thang.m - 1, 1)), lech = (dau.getUTCDay() + 6) % 7;
+    var soNgay = new Date(Date.UTC(thang.y, thang.m, 0)).getUTCDate();
+    var soO = Math.ceil((lech + soNgay) / 7) * 7;
+    var g = $("oLich"); g.textContent = "";
+    for (var i = 0; i < soO; i++) {
+      var d = new Date(Date.UTC(thang.y, thang.m - 1, 1 + i - lech)), k = khoaUTC(d), ds = nhom[k] || [];
+      var o = el("button", "o-ngay" + (k.slice(0, 7) !== tien ? " ngoai" : "") + (k === nay ? " nay" : ""));
+      o.type = "button"; o.dataset.khoa = k;
+      o.setAttribute("aria-pressed", String(k === ngayChon));
+      o.setAttribute("aria-label", THU[d.getUTCDay()] + " " + k.slice(8) + "/" + k.slice(5, 7) + (ds.length ? ", " + ds.length + " bài" : ", không có bài"));
+      o.appendChild(el("span", "so-ngay", String(d.getUTCDate())));
+      if (ds.length) {
+        var h = el("span", "hinh-o");
+        ds.forEach(function (b) {
+          var x = el("span", "bai-o mau-" + trangThai(b).lop), img = el("img");
+          img.src = b.anh; img.alt = ""; img.loading = "lazy";
+          x.appendChild(img); x.appendChild(el("span", "", phan(new Date(b.gio), tz).gio));
+          h.appendChild(x);
+        });
+        o.appendChild(h);
+      }
+      o.onclick = (function (k) { return function () {
+        ngayChon = k;
+        g.querySelectorAll(".o-ngay").forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.khoa === k)); });
+        veNgayChon(nhom);
+      }; })(k);
+      g.appendChild(o);
+    }
+    veNgayChon(nhom);
+  }
+  function veNgayChon(nhom) {
+    var c = $("ngayChon"), ds = nhom[ngayChon] || []; c.textContent = "";
+    var d = new Date(ngayChon + "T12:00:00Z"), n = nhanNgay(ngayChon, ds.length ? new Date(ds[0].gio) : d, tz);
+    if (!ds.length) n[0] = THU[d.getUTCDay()] + " " + ngayChon.slice(8) + "/" + ngayChon.slice(5, 7);
+    var h = el("h3"); h.appendChild(el("span", "", n[0]));
+    if (n[1]) h.appendChild(el("span", n[1] === "Hôm nay" ? "nay" : "", "· " + n[1]));
+    c.appendChild(h);
+    if (!ds.length) c.appendChild(el("div", "rong", "Không có bài nào ngày này."));
+    ds.forEach(function (b) { c.appendChild(dongBai(b)); });
+  }
+  function doiThang(buoc) {
+    var m = thang.m + buoc, y = thang.y;
+    if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; }
+    thang = { y: y, m: m }; veThang();
+  }
+  $("thangTruoc").onclick = function () { doiThang(-1); };
+  $("thangSau").onclick = function () { doiThang(1); };
+  $("thangNay").onclick = function () { thang = null; ngayChon = null; veThang(); };
+
   var SVG_REEL = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5"/><path d="M10 11.5v5l4.5-2.5z" fill="currentColor"/></svg>';
   function veLuoi() {
     var g = $("luoi"); g.textContent = "";
@@ -308,7 +434,7 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
 
   function veHet() {
     if (!data) return;
-    veSo(); veLich(); veLuoi();
+    veSo(); veThang(); veLich(); veLuoi();
     var p = phan(new Date(data.cap_nhat), tz);
     $("chan").textContent = "Dữ liệu cập nhật " + p.ngay + " lúc " + p.gio + (tz === TZ_VN ? " giờ Việt Nam" : " giờ New York");
   }
@@ -322,15 +448,21 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
       veHet();
     };
   });
-  function chonTab(laLuoi) {
-    $("tabLich").setAttribute("aria-selected", String(!laLuoi)); $("tabLuoi").setAttribute("aria-selected", String(laLuoi));
-    $("lich").hidden = laLuoi; $("luoiKhung").hidden = !laLuoi;
+  // 3 tab: lịch tháng / theo ngày / lưới trang. Phím mũi tên trái phải để đổi tab.
+  var TAB = [["tabThang", "thangKhung"], ["tabLich", "lich"], ["tabLuoi", "luoiKhung"]];
+  function chonTab(i) {
+    TAB.forEach(function (x, j) { var n = $(x[0]); n.setAttribute("aria-selected", String(j === i)); n.tabIndex = j === i ? 0 : -1; $(x[1]).hidden = j !== i; });
   }
-  $("tabLich").onclick = function () { chonTab(false); };
-  $("tabLuoi").onclick = function () { chonTab(true); };
+  TAB.forEach(function (x, i) {
+    $(x[0]).onclick = function () { chonTab(i); };
+    $(x[0]).onkeydown = function (e) {
+      var b = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!b) return;
+      var k = (i + b + TAB.length) % TAB.length; chonTab(k); $(TAB[k][0]).focus(); e.preventDefault();
+    };
+  });
 
   fetch("data.json?v=" + Date.now()).then(function (r) { return r.json(); }).then(function (d) { data = d; veHet(); })
-    .catch(function () { $("lich").textContent = "Không tải được dữ liệu."; });
+    .catch(function () { $("thangKhung").textContent = "Không tải được dữ liệu."; $("lich").textContent = "Không tải được dữ liệu."; });
   setInterval(function () { if (data) { veSo(); } }, 30000);
 })();
 </script>
