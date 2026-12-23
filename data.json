@@ -1,6 +1,6 @@
 {
   "tai_khoan": "aio.studio7",
-  "cap_nhat": "2026-12-07T12:54:15.106Z",
+  "cap_nhat": "2026-12-23T07:49:37.580Z",
   "bai": [
     {
       "ma": "IG01",
@@ -129,18 +129,220 @@
       "ma": "IG13",
       "loai": "anh",
       "ten": "Kéo ảnh vào ô chat AI",
-      "gio": "2026-12-07T21:03:00+07:00",
+      "gio": "2026-12-07T14:03:04.000Z",
       "chu": "Want a second opinion on a few screenshots? Skip the save, the rename, the upload button. Pick them on your shelf and drag them straight into the chat. Three references, one question, zero folders.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
       "anh": "img/IG13.jpg",
-      "trang_thai": "da-hen"
+      "trang_thai": "da-len",
+      "link": "https://www.instagram.com/aio.studio7/p/DgpmXtVny_q/"
     },
     {
       "ma": "IG14",
       "loai": "anh",
       "ten": "Bấm là mở khay",
-      "gio": "2026-12-08T00:19:00+07:00",
+      "gio": "2026-12-07T17:19:06.000Z",
       "chu": "Need that shot from an hour ago? It never left. One click on the corner button and the whole shelf opens, newest first, right where you left it.\n\n#editorlife #videoediting #creativeworkflow #aioshotsave",
       "anh": "img/IG14.jpg",
+      "trang_thai": "da-len",
+      "link": "https://www.instagram.com/aio.studio7/p/Dgp80oHH1-s/"
+    },
+    {
+      "ma": "H01",
+      "loai": "reel",
+      "ten": "Hiệp 1: Tìm lại ảnh vừa chụp",
+      "dai": 32,
+      "gio": "2026-12-23T21:06:00+07:00",
+      "chu": "Round 1: Find it.\nYour client wants that poster from this morning. You did screenshot it. It's in the Screenshots folder, next to every other one. Or it's on the shelf beside your work.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H01.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H02",
+      "loai": "reel",
+      "ten": "Hiệp 2: Ghim ảnh nổi trên cùng",
+      "dai": 28.4,
+      "gio": "2026-12-24T21:04:00+07:00",
+      "chu": "Round 2: Stay on top.\nAlt tab. Look. Alt tab. Forget. Alt tab again. Pin the reference and it stays over Premiere while you cut.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H02.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H03",
+      "loai": "reel",
+      "ten": "Hiệp 3: Dải 6 khung trong 3 giây",
+      "dai": 27.3,
+      "gio": "2026-12-25T21:09:00+07:00",
+      "chu": "Round 3: Catch the motion.\nHow does that transition work? One frozen frame won't tell you. Three seconds, six numbered frames, one strip.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H03.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H04",
+      "loai": "reel",
+      "ten": "Hiệp 4: Chụp cuộn trang dài",
+      "dai": 27.5,
+      "gio": "2026-12-26T21:03:00+07:00",
+      "chu": "Round 4: Go long.\nThe page is longer than your screen. You can snip it in four pieces and glue them together, or scroll once.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H04.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H05",
+      "loai": "reel",
+      "ten": "Hiệp 5: GIF dài tới 60 giây",
+      "dai": 22.9,
+      "gio": "2026-12-27T21:07:00+07:00",
+      "chu": "Round 5: Keep it rolling.\nThe best part of the demo was at second thirty four. The GIF ended at thirty.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H05.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H06",
+      "loai": "reel",
+      "ten": "Hiệp 6: Hút mã màu",
+      "dai": 27.1,
+      "gio": "2026-12-28T21:02:00+07:00",
+      "chu": "Round 6: Name that color.\n\"What's that orange?\" Point at it, press I, paste the code.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H06.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H07",
+      "loai": "reel",
+      "ten": "Hiệp 7: Che số thẻ và đường link",
+      "dai": 25.9,
+      "gio": "2026-12-29T21:08:00+07:00",
+      "chu": "Round 7: Hide it.\nEmails and phone numbers get hidden. The card number and the private link go out with the invoice.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H07.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H08",
+      "loai": "reel",
+      "ten": "Hiệp 8: Đánh số từng bước",
+      "dai": 26.9,
+      "gio": "2026-12-30T21:05:00+07:00",
+      "chu": "Round 8: Point it out.\n\"Click the blue button.\" There are nine blue buttons. Put a 1, a 2 and a 3 on them.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H08.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H09",
+      "loai": "reel",
+      "ten": "Hiệp 9: Kéo thả, khỏi tải lên mạng",
+      "dai": 26.9,
+      "gio": "2026-12-31T21:11:00+07:00",
+      "chu": "Round 9: Send it.\nOne picture, one person. It doesn't need a server and a link. Drag it into the chat.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H09.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H10",
+      "loai": "reel",
+      "ten": "Hiệp 10: Ảnh cũ tự quay lại",
+      "dai": 24.5,
+      "gio": "2027-01-01T21:03:00+07:00",
+      "chu": "Round 10: Bring it back.\nYesterday's screenshots shouldn't sit behind a login. Open the app and they're there.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H10.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H11",
+      "loai": "reel",
+      "ten": "Hiệp 11: Quay video vùng màn hình",
+      "dai": 27.2,
+      "gio": "2027-01-02T21:09:00+07:00",
+      "chu": "Round 11: Hit record.\nSome bugs only show up when things move. Record that part of the screen and drag the MP4 over.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H11.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H12",
+      "loai": "reel",
+      "ten": "Hiệp 12: Lấy chữ trong ảnh",
+      "dai": 23.3,
+      "gio": "2027-01-03T21:06:00+07:00",
+      "chu": "Round 12: Grab the words.\nStop retyping what's already on your screen. Press 5 and copy it.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H12.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H13",
+      "loai": "reel",
+      "ten": "Hiệp 13: Làm mờ trước khi gửi",
+      "dai": 26.7,
+      "gio": "2027-01-04T21:04:00+07:00",
+      "chu": "Round 13: Don't leak.\nThe time to blur your phone number is before you send the screenshot.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H13.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H14",
+      "loai": "reel",
+      "ten": "Hiệp 14: Sửa nét vẽ sau khi lưu",
+      "dai": 28.5,
+      "gio": "2027-01-05T21:08:00+07:00",
+      "chu": "Round 14: Fix it.\n\"Can you move that box a little?\" Yes. Even after you saved it.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H14.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H15",
+      "loai": "reel",
+      "ten": "Hiệp 15: Chạy trên Windows",
+      "dai": 27.9,
+      "gio": "2027-01-06T21:02:00+07:00",
+      "chu": "Round 15: Show up.\nEveryone told you to get CleanShot. You're on Windows. This one's for you.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H15.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H16",
+      "loai": "reel",
+      "ten": "Hiệp 16: Trả tiền một lần",
+      "dai": 26,
+      "gio": "2027-01-07T21:07:00+07:00",
+      "chu": "Round 16: Pay once.\nYou wanted a screenshot app. You didn't want another yearly renewal.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H16.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H17",
+      "loai": "reel",
+      "ten": "Hiệp 17: Tìm ảnh bằng một từ",
+      "dai": 26.9,
+      "gio": "2027-01-08T21:05:00+07:00",
+      "chu": "Round 17: Remember this.\nYou remember one word from that old quote. That's enough to find it.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H17.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H18",
+      "loai": "reel",
+      "ten": "Hiệp 18: Tài liệu từng bước",
+      "dai": 24.2,
+      "gio": "2027-01-09T21:09:00+07:00",
+      "chu": "Round 18: Explain it once.\nThe third client asking the same question gets a PDF.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H18.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H19",
+      "loai": "reel",
+      "ten": "Hiệp 19: Bảng ý tưởng",
+      "dai": 27.2,
+      "gio": "2027-01-10T21:03:00+07:00",
+      "chu": "Round 19: Get it together.\nTen projects, ten folders of references. Put them on one board.\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H19.jpg",
+      "trang_thai": "da-hen"
+    },
+    {
+      "ma": "H20",
+      "loai": "reel",
+      "ten": "Hiệp 20: Hiệp cuối, so cả 4 app",
+      "dai": 26.9,
+      "gio": "2027-01-11T21:06:00+07:00",
+      "chu": "Round 20: Final round.\nThree rivals, six jobs, checked on their own pages. Who's still standing?\n\n#videoediting #windowsapps #creativeworkflow #screenshot #aioshotsave",
+      "anh": "img/H20.jpg",
       "trang_thai": "da-hen"
     }
   ]
